@@ -1,0 +1,26 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1",
+  "app": "cat",
+  "global": "__sveltekit_1o46r5m",
+  "start": "_app/immutable/entry/start.CxHcWYyI.js",
+  "appEntry": "_app/immutable/entry/app.BCSqtvZ2.js",
+  "styles": [
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/assets/0.BIX_zsCl.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/entry/start.CxHcWYyI.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/CUZ4jIia.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/BON0hPGH.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/BFt_jR7k.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/Yn1DR64F.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/entry/app.BCSqtvZ2.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/FhqRwT_m.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/CM0aNtpp.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/Dt9sBoY0.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/chunks/0qEX6u3l.js",
+    "https://yissok.github.io/cat-dist/releases/002689a68b0944a1cf134d39d4b16a0278be97dd-50529458025-1/_app/immutable/nodes/0.C1oiXh6O.js"
+  ],
+  "viewport": "width=device-width, initial-scale=1"
+}

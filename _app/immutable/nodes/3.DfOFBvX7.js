@@ -1,1 +1,0 @@
-import"../chunks/Dj2zxyJn.js";import"../chunks/CxvkTaNz.js";import{E as o}from"../chunks/BooeVOAl.js";const t=!0,r="always",p=Object.freeze(Object.defineProperty({__proto__:null,prerender:t,trailingSlash:r},Symbol.toStringTag,{value:"Module"}));function l(e){o(e,{})}export{l as component,p as universal};

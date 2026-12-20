@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1",
+  "app": "cat",
+  "global": "__sveltekit_gzv251",
+  "start": "_app/immutable/entry/start.DveJEbeC.js",
+  "appEntry": "_app/immutable/entry/app.B8TsUHck.js",
+  "styles": [
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/assets/0.BIX_zsCl.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/entry/start.DveJEbeC.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/B2l0pE6w.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/CiW2Arez.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/B10etU5x.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/BlC7OGXP.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/entry/app.B8TsUHck.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/PPVm8Dsz.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/DSeYBcKm.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/cZWUPpmk.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/DJaMXC_E.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/chunks/Cv-J7AgB.js",
+    "https://yissok.github.io/cat-dist/releases/40391fbc72904b47a81fcb0e7db8a8873a05f2b2-50602612216-1/_app/immutable/nodes/0.cAuSRCVr.js"
+  ],
+  "viewport": "width=device-width, initial-scale=1"
+}

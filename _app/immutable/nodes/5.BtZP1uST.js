@@ -1,1 +1,0 @@
-import"../chunks/cZWUPpmk.js";import"../chunks/BmGIJYNH.js";import{E as o}from"../chunks/OclyPp-g.js";const t=!0,r="always",i=Object.freeze(Object.defineProperty({__proto__:null,prerender:t,trailingSlash:r},Symbol.toStringTag,{value:"Module"}));function s(e){o(e,{mode:"packs"})}export{s as component,i as universal};

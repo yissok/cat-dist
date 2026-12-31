@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1",
+  "app": "cat",
+  "global": "__sveltekit_1ei21ru",
+  "start": "_app/immutable/entry/start.BImSmaBO.js",
+  "appEntry": "_app/immutable/entry/app.BjSakGId.js",
+  "styles": [
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/assets/0.BIX_zsCl.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/entry/start.BImSmaBO.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/QBvIk9Ra.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/CS-aU7eI.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/A_XDYx-c.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/TtvtDZum.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/entry/app.BjSakGId.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/PPVm8Dsz.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/B_Wo8NHj.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/LdKykTR2.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/Bde1J3L9.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/chunks/D9x0UoWT.js",
+    "https://yissok.github.io/cat-dist/releases/c0be46fe9d80063bbeb66465fab1a7cb94e6aee2-52939071246-1/_app/immutable/nodes/0.DazIcqk9.js"
+  ],
+  "viewport": "width=device-width, initial-scale=1"
+}
